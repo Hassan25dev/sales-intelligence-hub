@@ -130,5 +130,29 @@ This project is open‑source and available under the **MIT License**.
 Special thanks to mentors, peers, and the Power BI community for inspiration and support.
 
 ---
+## 👤 About
+
+**Author:** HASSANE AMANAD  
+
+**Context:** 
+Personal portfolio project focused on Business Intelligence and Sales Analytics using Power BI.
+This dashboard was developed to demonstrate practical skills in transforming raw sales data into clear, interactive, and decision-oriented insights.
+
+Created as part of the AI-Enhanced Data Analyst Bootcamp – JobInTech
+(in partnership with Groupe Holmarcom & AI Institute).
+
+**Skills Demonstrated:**  
+
+- Business Intelligence & interactive dashboard design
+- Data modeling (Star Schema)
+- DAX measures & KPI development
+- Time Intelligence (YTD, QTD, MTD, YoY)
+- Data storytelling & performance analysis
+- Visualization best practices in Power BI
+
+**License:** MIT  
+**GitHub:** [@Hassan25dev](https://github.com/Hassan25dev)
+
+---
 
 ### ⭐ If you like this project, consider giving it a star on GitHub!
